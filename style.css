@@ -3,12 +3,14 @@
     margin: 0;
     padding: 0;
     scroll-behavior: smooth;
+
 }
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #f5f5f5;
-    color: #333;
+    background: #f8fafc;
+    background-color: #003cffc9;
+    color: #1f2937;
     line-height: 1.6;
 }
 
@@ -16,7 +18,8 @@ body {
 /* ================= NAVIGATION ================= */
 
 nav {
-    background-color: darkblue;
+    background-color: rgb(38, 71, 236);
+    background: linear-gradient(120deg, #2665cb, #56a016);
     padding: 15px;
     text-align: center;
     position: sticky;
@@ -25,7 +28,7 @@ nav {
 }
 
 nav a {
-    color: white;
+    color: rgb(172, 183, 214);
     text-decoration: none;
     margin: 0 12px;
     font-size: 17px;
@@ -35,7 +38,10 @@ nav a {
 nav a:hover {
     color: yellow;
 }
-
+.hero {
+    background: linear-gradient(135deg, #1915ea, #43199c);
+    color: white;
+}
 
 /* ================= ALL SECTIONS ================= */
 
@@ -44,13 +50,13 @@ section {
     margin: 20px auto;
     max-width: 1100px;
     text-align: center;
-    background-color: white;
+    background: linear-gradient(135deg, #1915ea, #43199c);
     border-radius: 15px;
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
 }
 
 section h2 {
-    color: darkblue;
+    color: rgba(0, 0, 11, 0.97);
     margin-bottom: 25px;
     font-size: 30px;
 }
@@ -67,7 +73,7 @@ section h2 {
 }
 
 #home h1 {
-    color: darkblue;
+    color: rgba(1, 1, 15, 0.352);
     font-size: 40px;
     margin-bottom: 20px;
 }
@@ -181,7 +187,7 @@ button:hover {
 
 .skill-card {
 
-    background: white;
+    background: linear-gradient(135deg, #5c310e, #899f34);
 
     padding: 25px;
 
@@ -189,7 +195,7 @@ button:hover {
 
     text-align: center;
 
-    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    box-shadow: 0 8px 20px rgba(222, 219, 219, 0.1);
 
     transition: 0.3s ease;
 
@@ -244,7 +250,7 @@ button:hover {
     padding: 20px;
     border: 2px solid darkblue;
     border-radius: 12px;
-    background-color: white;
+    background: linear-gradient(135deg, #65114d, #a01666);
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -282,16 +288,16 @@ button:hover {
 .project-card {
     width: 280px;
     padding: 25px;
-    border: 2px solid #ddd;
+    border: 2px solid #241818;
     border-radius: 12px;
-    background-color: white;
+    background: linear-gradient(135deg, #5c310e, #899f34);
     box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.15);
     transition: 0.3s;
 }
 
 .project-card:hover {
     transform: translateY(-10px);
-    box-shadow: 5px 10px 20px rgba(0, 0, 0, 0.25);
+    box-shadow: 5px 10px 20px rgba(16, 1, 1, 0.25);
 }
 
 .project-card h3 {
@@ -335,7 +341,7 @@ td {
 }
 
 th {
-    background-color: darkblue;
+    background-color: rgb(38, 64, 120);
     color: white;
 }
 
@@ -387,7 +393,7 @@ tr:nth-child(even) {
 /* ================= FOOTER ================= */
 
 footer {
-    background-color: darkblue;
+    background-color: #1e293b;
     color: white;
     text-align: center;
     padding: 25px;
