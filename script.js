@@ -72,6 +72,9 @@ function showMessage() {
     );
 
 }
+function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("active");
+}
 
 
 // ================= CONSOLE INFORMATION =================
