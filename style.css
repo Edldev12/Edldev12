@@ -525,7 +525,9 @@ footer h2 {
 
     .hero {
         min-height: 0;
-        padding: 40px 15px;
+        padding: 20px;
+        gap: 15px;
+        flex-direction: column;
     }
 
     .hero-content {
@@ -536,9 +538,11 @@ footer h2 {
 
     .hero-text {
         width: 100%;
+        margin-top: 0;
     }
 
     .hero-text h1 {
+        margin-top: 0;
         font-size: 40px;
     }
 
@@ -556,18 +560,16 @@ footer h2 {
 
     .hero-image {
         width: 100%;
+        order: -1;      /* Moves the image above the text */
+        margin-bottom: 10px;
     }
+
 
     .profile-photo {
-        width: 300px;
-        height: 300px;
+        width: 400px;
+        height: 400px;
         border-radius: 50%;
         object-fit: cover;
-    }
-
-    .hero-image {
-        order: -1;      /* Moves the image above the text */
-        margin-bottom: 20px;
     }
 
     section {
