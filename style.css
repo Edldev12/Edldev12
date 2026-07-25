@@ -187,10 +187,9 @@ header {
 }
 
 .profile-photo {
-    width: 220px;
-    height: 220px;
+    width: min(100%, 350px);
+    aspect-ratio: 1 / 1;
     object-fit: cover;
-    object-position: center;
     border-radius: 50%;
     border: 6px solid var(--primary);
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
@@ -526,7 +525,7 @@ footer h2 {
     }
 
     .hero {
-        min-height: auto;
+        min-height: 0;
         padding: 40px 15px;
     }
 
