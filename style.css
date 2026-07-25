@@ -481,7 +481,7 @@ footer h2 {
 
     .navbar {
         justify-content: center;
-        min-height: 70px;
+        min-height: 0px;
     }
 
     .menu-btn {
