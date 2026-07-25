@@ -525,28 +525,32 @@ footer h2 {
 
     .hero {
         min-height: 0;
-        padding: 20px;
+        height: auto;
+        padding: 40px 20px;
         gap: 15px;
         flex-direction: column;
+        justify-self: flex-start;
     }
 
     .hero-content {
         flex-direction: column;
         text-align: center;
         gap: 25px;
+        margin-top: 0%;
     }
 
     .hero-text {
         width: 100%;
-        margin-top: 0;
+        margin-top: 0%;
     }
 
     .hero-text h1 {
-        margin-top: 0;
+        margin-top: 0%;
         font-size: 40px;
     }
 
     .hero-text h2 {
+        margin-top: 0%;
         font-size: 28px;
     }
 
@@ -561,7 +565,7 @@ footer h2 {
     .hero-image {
         width: 100%;
         order: -1;      /* Moves the image above the text */
-        margin-bottom: 10px;
+        margin-bottom: 15px;
     }
 
 
