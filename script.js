@@ -72,9 +72,7 @@ function showMessage() {
     );
 
 }
-function toggleMenu() {
-    document.getElementById("navLinks").classList.toggle("active");
-}
+
 
 
 // ================= CONSOLE INFORMATION =================
@@ -88,3 +86,6 @@ console.log("Department:", student.department);
 console.log("Goal:", student.goal);
 
 console.log("Skills:", skills);
+function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("active");
+}
