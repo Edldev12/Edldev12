@@ -27,9 +27,9 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 20px 8%;
+    padding: 15px 25px;
     background: #0f172a;
-    position: fixed;
+    position: relative;
     top: 0;
     left: 0;
     width: 100%;
@@ -38,16 +38,17 @@ body {
 }
 
 .logo {
-    font-size: 30px;
-    font-weight: 700;
+    font-size: 1.8rem;
+    font-weight: bold;
     color: #38bdf8;
 }
 .menu-btn {
     display: none;
     background: none;
     border: none;
-    font-size: 30px;
+    font-size: 28px;
     cursor: pointer;
+    color: white;
 }
 
 .nav-links {
@@ -503,11 +504,20 @@ footer {
         overflow: hidden;
     }
     .menu-btn {
-        display: block;
+        position: absolute;
+        left: 15px;
+        top:50%;
+        transform: translate(-50%);
+        display: white;
     }
 
+    .logo {
+        margin: 0 auto;
+        text-align: center;
+    }
     .navbar {
-        flex-direction: column;
+       justify-content: center;
+       position: relative;
     }
 
     nav a {
@@ -517,13 +527,16 @@ footer {
     }
     .nav-links {
         flex-direction: column;
+        flex-direction: column;
         align-items: center;
+        position: absolute;
+        top: 65px;
+        left: 15px;
+        width: 220px;
+        background: #1e1e2f;
+        padding: 15px;
         gap: 15px;
         display: none;
-        position: absolute;
-        right: 20px;
-        top: 60px;
-        background: #222;
         padding: 20px;
         border-radius: 10px;
     }
