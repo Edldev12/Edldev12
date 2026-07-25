@@ -535,7 +535,7 @@ footer h2 {
     .hero-content {
         flex-direction: column;
         text-align: center;
-        gap: 25px;
+        gap: 15px;
         margin-top: 0%;
     }
 
@@ -565,7 +565,7 @@ footer h2 {
     .hero-image {
         width: 100%;
         order: -1;      /* Moves the image above the text */
-        margin-bottom: 15px;
+        margin-bottom: 0%;
     }
 
 
